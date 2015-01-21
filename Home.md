@@ -4,13 +4,40 @@ __Nova is currently in an alpha state and as such is unstable and not suitable f
 
 1. Install composer (recommended to install globally; for more information, see [here](https://getcomposer.org/doc/00-intro.md))
 2. Create a new database for Nova
-3. Edit the `.env` file in the Nova root with your database credentials
+3. Create a `.env` file in the Nova root and copy the contents in the section below into, replacing the information with your own database connection information
 4. Run `composer install` from the Nova root
 5. Run `php artisan migrate` from the Nova root (make sure that `php` is in your path, otherwise you'll get errors when trying to run PHP commands from the command line)
 
+#### .env
+
+```
+APP_ENV=local
+APP_DEBUG=true
+APP_KEY=SomeRandomString
+
+DB_HOST=localhost
+DB_DATABASE=nova_nextgen_l5
+DB_USERNAME=root
+DB_PASSWORD=root
+DB_PREFIX=nova_
+
+CACHE_DRIVER=file
+SESSION_DRIVER=file
+
+MAIL_DRIVER=MailDriver
+MAIL_HOST=MailHost
+MAIL_PORT=MailPort
+MAIL_USERNAME=MailUsername
+MAIL_PASSWORD=MailPassword
+MAIL_SENDMAIL_PATH=MailSendmailPath
+MAIL_ENCRYPTION=MailEncryption
+```
+
 ## Routes
 
-For now, you can view and edit routes directly by viewing and editing `nova/src/Foundation/Http/routes.php`. In the future, there will be a user interface for doing this.
+For now, you can view registered routes by viewing `nova/src/Foundation/Http/routes.php`. In the future, there will be a user interface for doing this. There is also a `routes.php` file at the root that you can use to add your own routes for testing and development purposes.
+
+_This routes file will not be available in future version of Nova 3 after the Page Manager has been built!_
 
 If you want to view all routes that have been registered, you can run the `php artisan routes` command from the command line.
 
