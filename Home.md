@@ -48,3 +48,5 @@ Because of the nature of Nova's development, you'll want to pull the latest sour
 1. `composer install`
 2. `php artisan migrate:reset`
 3. `php artisan migrate`
+
+_Note: it's important to do a `composer install` instead of `composer update`. The `install` command will use the lock file that's pulled down from the repo to install dependencies, but the `update` command will go out and pull the latest. In those situations, you could be pulling something that breaks Nova, so the safer option is to do `install` and let us handle the updating piece and verifying that things work as expected._
