@@ -16,9 +16,9 @@ APP_DEBUG=true
 APP_KEY=SomeRandomString
 
 DB_HOST=localhost
-DB_DATABASE=nova_nextgen_l5
-DB_USERNAME=root
-DB_PASSWORD=root
+DB_DATABASE=DbName
+DB_USERNAME=DbUsername
+DB_PASSWORD=DbPassword
 DB_PREFIX=nova_
 
 CACHE_DRIVER=file
