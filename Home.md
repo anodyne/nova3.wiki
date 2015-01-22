@@ -2,11 +2,17 @@
 
 __Nova is currently in an alpha state and as such is unstable and not suitable for production environments.__
 
-1. Install composer (recommended to install globally; for more information, see [here](https://getcomposer.org/doc/00-intro.md))
-2. Create a new database for Nova
-3. Create a `.env` file in the Nova root and copy the contents in the section below into, replacing the information with your own database connection information
-4. Run `composer install` from the Nova root
-5. Run `php artisan migrate` from the Nova root (make sure that `php` is in your path, otherwise you'll get errors when trying to run PHP commands from the command line)
+1. Clone the `anodyne/nova3` repository to your computer.
+2. Make sure the following directories have permissions of 775
+    - `storage/logs`
+    - `storage/framework/sessions`
+    - `storage/framework/views`
+    - `storage/framework/cache`
+3. Install composer (recommended to install globally; for more information, see [here](https://getcomposer.org/doc/00-intro.md))
+4. Create a new database for Nova
+5. Create a `.env` file in the Nova root and copy the contents in the section below into, replacing the information with your own database connection information
+6. Run `composer install` from the Nova root
+7. Run `php artisan migrate` from the Nova root (make sure that `php` is in your path, otherwise you'll get errors when trying to run PHP commands from the command line)
 
 #### .env
 
