@@ -3,9 +3,7 @@
 __Nova is currently in an alpha state and as such is unstable and not suitable for production environments.__
 
 1. Clone the `anodyne/nova3` repository to your computer.
-2. Make sure the following directories have permissions of 777
-    - `storage/framework`
-    - `storage/framework/views`
+2. Run the command `chmod -R 777 storage` to make sure the `storage` directories can be written to by the server.
 3. Install composer (recommended to install globally; for more information, see [here](https://getcomposer.org/doc/00-intro.md))
 4. Create a new database for Nova
 5. Create a `.env` file in the Nova root and copy the contents in the section below into it
