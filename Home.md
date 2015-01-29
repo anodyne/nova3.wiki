@@ -8,16 +8,8 @@ __Nova is currently in an alpha state and as such is unstable and not suitable f
     2. `chmod -R 777 config`
 3. Install composer (recommended to install globally; for more information, see [here](https://getcomposer.org/doc/00-intro.md))
 4. Create a new database for Nova
-5. Create a `.env` file in the Nova root and copy the contents in the section below into it
-6. Run `composer install --no-dev` from the Nova root
-
-#### .env
-
-```
-APP_ENV=production
-APP_DEBUG=true
-APP_KEY=SomeRandomString
-```
+5. Run `composer install --no-dev` from the Nova root
+6. Navigate to the site and the setup process will take over
 
 ## Routes
 
