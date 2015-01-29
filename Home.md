@@ -14,7 +14,7 @@ __Nova is currently in an alpha state and as such is unstable and not suitable f
 #### .env
 
 ```
-APP_ENV=local
+APP_ENV=production
 APP_DEBUG=true
 APP_KEY=SomeRandomString
 ```
