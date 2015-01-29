@@ -29,15 +29,11 @@ If you want to view all routes that have been registered, you can run the `php a
 
 ## Updating
 
-Because of the nature of Nova's development, you'll want to pull the latest source on a regular basis to get the stuff that's being worked on. After pulling the source (either from the command line or through one of Github's tools), you'll need to do a few things to make sure you're using the latest code and database:
+Because of the nature of Nova's development, you'll want to pull the latest source on a regular basis to get the stuff that's being worked on. After pulling the source (either from the command line or through one of Github's tools), you'll need to do two things:
 
-1. Run the following commands:
-    1. `composer install --no-dev`
-    2. `php artisan cache:clear`
-    3. `php artisan migrate:reset`
-2. Delete the following files:
-    1. `config/database.php`
-    2. `config/mail.php`
-    3. `config/session.php`
+1. Run `composer install --no-dev` from the command line
+2. Navigate to the Setup Center at `/setup` and use the uninstall option to remove Nova entirely
+
+After uninstalling Nova, you'll be redirected back to the Setup Center and be able to do a fresh install.
 
 _Note: it's important to do a `composer install` instead of `composer update`. The `install` command will use the lock file that's pulled down from the repo to install dependencies, but the `update` command will go out and pull the latest. In those situations, you could be pulling something that breaks Nova, so the safer option is to do `install` and let us handle the updating piece and verifying that things work as expected._
