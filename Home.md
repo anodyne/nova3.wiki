@@ -21,11 +21,17 @@ _This routes file will not be available in future versions of Nova 3 after the P
 
 ## Updating
 
-Because of the nature of Nova's development, you'll want to pull the latest source on a regular basis to get the stuff that's being worked on. After pulling the source (either from the command line or through one of Github's tools), you'll need to do two things:
+Because of the nature of Nova's development, you'll want to pull the latest source on a regular basis to get the stuff that's being worked on.
+
+#### Before Pulling the Source
+
+Before you pull the source from the repo, it's important to do the uninstall first. There are often lots of changes, some of which can be breaking and cause major problems with your system. Uninstall everything first.
+
+#### After Uninstalling
+
+After you've uninstalled the system, pull the source from the repo (either from the command line or through one of Github's tools), and then take the following steps:
 
 1. Run `composer install` from the command line (use the `--no-dev` flag if you don't want to pull the development dependencies)
-2. Navigate to the Setup Center at `/setup` and use the uninstall option to remove Nova entirely
-
-After uninstalling Nova, you'll be redirected back to the Setup Center and be able to do a fresh install.
+2. Navigate to the Setup Center at `/setup` and do a fresh install
 
 _Note: it's important to do a `composer install` instead of `composer update`. The `install` command will use the lock file that's pulled down from the repo to install dependencies, but the `update` command will go out and pull the latest. In those situations, you could be pulling something that breaks Nova, so the safer option is to do `install` and let us handle the updating piece and verifying that things work as expected._
