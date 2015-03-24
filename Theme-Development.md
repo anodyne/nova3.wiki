@@ -22,9 +22,15 @@ __Note:__ putting the `bootstrap.js` file in your theme will have impact. Becaus
 
 The `components` folder is where views you want to override are stored. Unlike previous versions of Nova, this isn't just limited to pages and Javascript. In Nova NextGen, you can override emails, error pages, Javascript, pages, partials, structures, style views, and templates. Much like previous versions of Nova, simply copy the file you want to override into the appropriate folder in your theme and make your changes. You can see all of the base components in `nova/views/components`.
 
+When it comes to structure files, it is our recommendation that you do __not__ override the structure files. If you do override the structure files, you'll need to be aware of any and all changes made to the core structure files so it doesn't break Nova.
+
+As for template files, you're free to override those to build your HTML structure into what you want.
+
 ### Theme Class
 
 Another major change in Nova NextGen is how themes are actually rendered. In previous versions of Nova, the controllers did all of the rendering, meaning that it was difficult to make any changes to significant pieces of Nova's skins without altering the core or going to extraordinary lengths. In NextGen, we've made it much easier to make changes to how different components are built up. By default, Nova NextGen will spin up a Theme class from the core that provides all the "instructions" for how to build up the individual components that make up a theme. You can, however, create your own Theme class in your skin folder and override any of those methods to take control of how pieces are built up.
+
+This new way of building up the theme components gives theme developers _ultimate_ control to tweak and change things to their liking that only impact their own skin.
 
 #### Option 1: Extend the Base Theme
 
@@ -53,7 +59,11 @@ class Theme extends BaseTheme {
 }
 ```
 
-This new way of building up the theme components gives theme developers _ultimate_ control to tweak and change things to their liking that only impact their own skin.
+You can even retain the work being done by the base Theme class and make changes before or after that by calling the parent method:
+
+```php
+parent::menu($page);
+```
 
 #### Option 2: Implement the `Themeable` and `ThemeableInfo` Interfaces
 
@@ -77,6 +87,14 @@ class Theme implements Themeable, ThemeableInfo {
 This involves far more work, but it gives you the ability to control absolutely everything about how the theme is built up.
 
 ## Miscellaneous
+
+### Menu Types
+
+There are 2 types of menus available in Nova NextGen: classic and combined.
+
+The classic menu works the same as previous versions of Nova. There are two separate pieces: a main menu and a sub menu. In order to get the classic menu working in your theme, you only have to change your template to include the `$menuMain` and `$menuSub` variables where you want them.
+
+The combined menu pulls the sub menu into dropdown menus underneath the main menu. You don't need to do anything to get the combined menu working as its the default option in the template file that comes out of the core. (For the curious, there's a third menu variable, `$menuCombined`, which handles building and displaying that menu.)
 
 ### Web Fonts
 
