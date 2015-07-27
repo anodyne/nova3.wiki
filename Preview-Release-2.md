@@ -8,6 +8,8 @@
 
 ## Known Issues
 
+We're aware of the following list of issues in Preview Release 2. Please don't report issues for these items. If you find issues other than what's listed below, please (open an issue)[issues].
+
 - Menu items don't allow for setting access levels
     - _Access control systems and access control triggers for menu items will be put into place in a future preview release_
 - Admin menu items show even when logged out
