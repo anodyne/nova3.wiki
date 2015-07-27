@@ -9,5 +9,6 @@
 ## Known Issues
 
 - Menu items don't allow for setting access levels
+    - _Access control systems and access control triggers for menu items will be put into place in a future preview release_
 - Admin menu items show even when logged out
-    - _Access control systems will be put into place in a future preview release_
+    - _Authentication triggers for menu items will be put into place in a future preview release_
