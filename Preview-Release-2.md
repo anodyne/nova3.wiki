@@ -2,6 +2,8 @@
 
 ## What's New
 
+- Logging in
+- Resetting passwords
 - Page Manager
 - Page Content Manager
 - Menu Manager
