@@ -41,6 +41,7 @@ return [
 		'name' => "name",
 		'email' => "me@example.com",
 		'password' => "password",
+                'role' => 1,
 	],
 
 	'character' => [
