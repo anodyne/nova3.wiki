@@ -53,7 +53,7 @@ return [
 		'theme' => "pulsar"
 	],
 
-        'content' => [
+    'content' => [
 		1 => ['value' => "USS Nova NCC-41510-C"],
 	],
 
