@@ -54,7 +54,7 @@ return [
 	],
 
     'content' => [
-		1 => ['value' => "USS Nova NCC-41510-C"],
+		'sim.name' => "USS Nova NCC-41510-C",
 	],
 
 ];
