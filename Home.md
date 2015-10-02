@@ -50,7 +50,11 @@ return [
 	],
 
 	'settings' => [
-		'sim_name' => "USS Nova NCC-41510-C"
+		'theme' => "pulsar"
+	],
+
+        'content' => [
+		1 => ['value' => "USS Nova NCC-41510-C"],
 	],
 
 ];
