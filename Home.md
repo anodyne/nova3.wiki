@@ -42,6 +42,7 @@ return [
 		'email' => "me@example.com",
 		'password' => "password",
                 'role' => 1,
+                'status' => Status::ACTIVE,
 	],
 
 	'character' => [
@@ -54,7 +55,7 @@ return [
 	],
 
     'content' => [
-		'sim.name' => "USS Nova NCC-41510-C",
+		'sim.name' => "USS Nova",
 	],
 
 ];
